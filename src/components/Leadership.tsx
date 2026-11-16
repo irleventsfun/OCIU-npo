@@ -32,7 +32,7 @@ export const Leadership = () => {
                   <CardContent className="p-0">
                     {/* Image or Icon */}
                     {leader.image ? <div className="w-full h-64 overflow-hidden bg-gradient-hero">
-                        <img src={leader.image} alt={leader.name} className="w-full h-full object-contain" />
+                        <img loading="lazy" decoding="async" src={leader.image} width={854} height={854} alt={leader.name} className="w-full h-full object-contain" />
                       </div> : <div className="w-full h-64 bg-gradient-hero flex items-center justify-center">
                         <Icon className="w-24 h-24 text-white/80" />
                       </div>}
@@ -45,7 +45,7 @@ export const Leadership = () => {
                             {leader.name}
                           </h3>
                         </div>
-                        <p className="text-lg font-semibold text-primary">
+                        <p className="text-lg font-semibold text-blue-800">
                           {leader.role}
                         </p>
                       </div>

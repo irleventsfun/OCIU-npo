@@ -29,8 +29,9 @@ export const Podcast = () => {
             <div className="animate-slide-up">
               <Card className="overflow-hidden border-2 hover:border-accent/40 transition-all hover:shadow-2xl">
                 <CardContent className="p-0">
-                  <img 
-                    src={podcastCover} 
+                  <img loading="lazy" decoding="async" 
+                    src={podcastCover}
+                    width={960} height={960}
                     alt="Unspoken Truths Podcast Cover"
                     className="w-full h-auto"
                   />

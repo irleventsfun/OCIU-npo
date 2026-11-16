@@ -17,9 +17,9 @@ export default defineConfig(({ mode }) => ({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'mask-icon.svg'],
       manifest: {
-        name: 'CamoFlow OS',
-        short_name: 'CamoFlow',
-        description: 'Local-first AI Operating System',
+        name: 'Our Community in Unity',
+        short_name: 'OCIU',
+        description: 'Each One Teach One - Empowering Communities',
         theme_color: '#000000',
         icons: [
           {

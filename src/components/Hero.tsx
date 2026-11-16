@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import logoSquare from "@/assets/logo-square.png";
+import logoSquare from "@/assets/logo-square.webp";
 import { ArrowRight } from "lucide-react";
 
 export const Hero = () => {
@@ -12,12 +12,13 @@ export const Hero = () => {
       </div>
 
       <div className="container mx-auto px-4 z-10">
-        <div className="max-w-5xl mx-auto text-center space-y-8 animate-fade-in">
+        <div className="max-w-5xl mx-auto text-center space-y-8">
           {/* Logo */}
           <div className="flex justify-center mb-8">
             <div className="inline-flex items-center justify-center rounded-[2rem] bg-[hsl(var(--logo-background))] p-4 md:p-6 shadow-2xl shadow-black/25">
               <img 
-                src={logoSquare} 
+                src={logoSquare}
+                width={320} height={320} fetchPriority="high" 
                 alt="Community & Unity Logo" 
                 className="w-64 h-64 md:w-80 md:h-80"
               />

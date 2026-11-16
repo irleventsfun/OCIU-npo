@@ -73,7 +73,7 @@ export const DigitalAgency = () => {
                             <CardTitle className="text-xl">{project.name}</CardTitle>
                           </div>
                         </div>
-                        <Badge variant={project.status === "Live" ? "secondary" : "outline"}>
+                        <Badge className={project.status === "Live" ? "bg-blue-800 text-white hover:bg-blue-900" : ""} variant={project.status === "Live" ? "secondary" : "outline"}>
                           {project.status}
                         </Badge>
                       </div>
